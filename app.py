@@ -8,10 +8,10 @@ with open("iris_model.pkl", "rb") as file:
   model = pickle.load(file)
 # input validation
 class IrisInput(BaseModel):
-  sepal_length.float = Field(gt=0)
-  sepal_width.float = Field(gt=0)
-  petal_length.float = Field(gt=0)
-  petal_width.float = Field(gt=0)
+  sepal_length:float = Field(gt=0)
+  sepal_width:float = Field(gt=0)
+  petal_length:float = Field(gt=0)
+  petal_width:float = Field(gt=0)
 flower_names = ["Setosa", "Versicolor", "Virginica"]
 # Prediction endpoint
 @app.post("/predict")
