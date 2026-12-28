@@ -2,7 +2,7 @@ import pickle
 import numpy as np
 from fastapi import FastAPI
 from pydantic import BaseModel, Field
-app = FastAPI(TITLE="Iris Prediction API")
+app = FastAPI(title="Iris Prediction API")
 # load trained model
 with open("iris_model.pkl", "rb") as file:
   model = pickle.load(file)
