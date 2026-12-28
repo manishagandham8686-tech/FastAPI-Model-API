@@ -26,5 +26,5 @@ def predict_flower(data: IrisInput):
   }
   @app.get("/")
   def home():
-    return {"message": "Iris API is running")
+    return {"message": "Iris API is running"}
     
